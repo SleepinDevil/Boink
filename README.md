@@ -1,4 +1,4 @@
-# Booboink
+# Boink
 
 An experiment in jiggle physics for the browser. Shake or tilt your phone,
 drag with the mouse, or use two fingers to move the two sides independently.
